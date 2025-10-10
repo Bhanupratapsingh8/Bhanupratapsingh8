@@ -7,8 +7,8 @@
 
 <p align="left"> <a href="https://twitter.com/bhanupr16406541" target="blank"><img src="https://img.shields.io/twitter/follow/bhanupr16406541?logo=twitter&style=for-the-badge" alt="bhanupr16406541" /></a> </p>
 
-- 📄 Know about my experiences [[https://drive.google.com/file/d/1LFP86Ep0kucvH8deYKjKBmppaMMiKkwa/view](https://drive.google.com/file/d/1LFP86Ep0kucvH8deYKjKBmppaMMiKkwa/view)
-](https://docs.google.com/document/d/1Yuv1LU7q6Q9gLjNEBUw5fC0EKvA4iNhK/edit?usp=sharing&ouid=108250921410752545770&rtpof=true&sd=true)
+- 📄 Know about my experiences [[[https://drive.google.com/file/d/1LFP86Ep0kucvH8deYKjKBmppaMMiKkwa/view](https://drive.google.com/file/d/1LFP86Ep0kucvH8deYKjKBmppaMMiKkwa/view)
+](https://docs.google.com/document/d/1Yuv1LU7q6Q9gLjNEBUw5fC0EKvA4iNhK/edit?usp=sharing&ouid=108250921410752545770&rtpof=true&sd=true)](https://docs.google.com/document/d/1Yuv1LU7q6Q9gLjNEBUw5fC0EKvA4iNhK)
 - ⚡ Fun fact **I think I am funny**
 
 <h3 align="left">Connect with me:</h3>
