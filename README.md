@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Bhanu Pratap Singh</h1>
-<h3 align="center">A passionate data analyst from India</h3>
+<h3 align="center">AI and Full-Stack Engineer with experience in scalable SaaS platforms, LLM agents, microservices, and cloud infrastructure. Skilled in AI model evaluation, coding tool benchmarking, backend optimization, and system reliability. Passionate about building production-ready AI solutions and improving developer workflows through evidence-based testing and automation.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bhanupratapsingh8&label=Profile%20views&color=0e75b6&style=flat" alt="bhanupratapsingh8" /> </p>
 
