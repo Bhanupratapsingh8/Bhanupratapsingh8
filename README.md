@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/bhanupr16406541" target="blank"><img src="https://img.shields.io/twitter/follow/bhanupr16406541?logo=twitter&style=for-the-badge" alt="bhanupr16406541" /></a> </p>
 
-- 📄 Know about my experiences (https://docs.google.com/document/d/1Yuv1LU7q6Q9gLjNEBUw5fC0EKvA4iNhK)
+- 📄 Know about my experiences 
 - ⚡ Fun fact **I think I am funny**
 
 <h3 align="left">Connect with me:</h3>
